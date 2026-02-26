@@ -1,0 +1,7 @@
+crewai
+langchain-ollama
+streamlit
+yfinance
+cryptography
+pandas
+plotly
